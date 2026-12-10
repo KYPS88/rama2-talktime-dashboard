@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T03:57:51",
-  "updated_label": "10/12/2026 03:57",
+  "updated_at": "2026-12-10T04:00:35",
+  "updated_label": "10/12/2026 04:00",
   "source": "https://client.yalecom.co.th/custom_menu/extension_summary_outbound",
   "row_count": 3,
   "rows": [
@@ -43,23 +43,23 @@
     {
       "extension": "312",
       "name": "มี่",
-      "total_calls": 19,
-      "answered": 10,
+      "total_calls": 20,
+      "answered": 11,
       "missed": 9,
-      "talktime": 511,
-      "avg": 51,
+      "talktime": 532,
+      "avg": 48,
       "_raw": [
         "312",
         "มี่",
-        "19",
-        "10",
+        "20",
+        "11",
         "9",
         "0",
-        "0:11:57",
-        "0:08:31",
+        "0:12:36",
+        "0:08:52",
         "5",
         "5",
-        "5"
+        "6"
       ],
       "_headers": [
         "หมายเลข",

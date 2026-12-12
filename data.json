@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T06:00:39",
-  "updated_label": "12/12/2026 06:00",
+  "updated_at": "2026-12-12T06:30:33",
+  "updated_label": "12/12/2026 06:30",
   "source": "https://client.yalecom.co.th/custom_menu/extension_summary_outbound",
   "row_count": 3,
   "rows": [
@@ -43,22 +43,22 @@
     {
       "extension": "309",
       "name": "อุ๋ย",
-      "total_calls": 118,
-      "answered": 56,
+      "total_calls": 119,
+      "answered": 57,
       "missed": 62,
-      "talktime": 3264,
+      "talktime": 3346,
       "avg": 58,
       "_raw": [
         "309",
         "อุ๋ย",
-        "118",
-        "56",
+        "119",
+        "57",
         "62",
         "0",
-        "1:12:18",
-        "0:54:24",
+        "1:13:13",
+        "0:55:46",
+        "21",
         "20",
-        "19",
         "37"
       ],
       "_headers": [

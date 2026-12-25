@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T07:28:32",
-  "updated_label": "25/12/2026 07:28",
+  "updated_at": "2026-12-25T07:30:41",
+  "updated_label": "25/12/2026 07:30",
   "source": "https://client.yalecom.co.th/custom_menu/extension_summary_outbound",
   "row_count": 3,
   "rows": [
@@ -79,23 +79,23 @@
     {
       "extension": "302",
       "name": "เตย",
-      "total_calls": 11,
-      "answered": 10,
+      "total_calls": 12,
+      "answered": 11,
       "missed": 1,
-      "talktime": 526,
-      "avg": 52,
+      "talktime": 771,
+      "avg": 70,
       "_raw": [
         "302",
         "เตย",
+        "12",
         "11",
-        "10",
         "1",
         "0",
-        "0:04:13",
-        "0:08:46",
-        "5",
+        "0:04:24",
+        "0:12:51",
         "6",
-        "4"
+        "6",
+        "5"
       ],
       "_headers": [
         "หมายเลข",
